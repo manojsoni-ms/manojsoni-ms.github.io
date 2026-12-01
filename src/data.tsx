@@ -4,10 +4,10 @@ import { FaAws } from 'react-icons/fa'
 import { Radio, Cable, ShieldCheck, KeyRound, CreditCard, Sparkles, Server } from 'lucide-react'
 
 // ---- Edit these. Empty string hides the link. ----
-export const LINKEDIN_URL = ''
-export const GITHUB_URL = ''
+export const LINKEDIN_URL = 'https://www.linkedin.com/in/manoj-soni-19107521b/'
+export const GITHUB_URL = 'https://github.com/manojsoni-ms'
 export const EMAIL = 'manojsoni0495@gmail.com'
-export const RESUME_PATH = `${import.meta.env.BASE_URL}Manoj_Soni_Resume.pdf`
+export const RESUME_PATH = `${import.meta.env.BASE_URL}Manoj Soni — Full Stack Software Engineer.pdf`
 export const manojimg1 = `${import.meta.env.BASE_URL}manoj-p-1.png`
 export const manojimg2 = `${import.meta.env.BASE_URL}manoj-p-2.png`
 
