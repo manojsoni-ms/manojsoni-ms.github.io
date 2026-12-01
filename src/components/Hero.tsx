@@ -2,7 +2,7 @@ import { motion } from 'framer-motion'
 import { Award, CheckCircle2, ChevronRight, Layers } from 'lucide-react'
 import Splash from './Splash'
 import { PROFILE_IMAGE } from '../data'
-const stats = [{ n: '4+', l: 'Years of Experience', href: '#experience', Icon: Award }, { n: '8', l: 'Projects Delivered', href: '#portfolio', Icon: CheckCircle2 }, { n: '3', l: 'Frameworks: Angular, React, Flutter', href: '#skills', Icon: Layers }]
+const stats = [{ n: '4+', l: 'Years of Experience', href: '#experience', Icon: Award }, { n: '8', l: 'Projects Delivered', href: '#portfolio', Icon: CheckCircle2 }, { n: '3', l: 'Frameworks: Angular, React', href: '#skills', Icon: Layers }]
 export default function Hero() {
   return (
     <section id="home" className="pb-10 pt-28 md:pt-32">

@@ -1,5 +1,5 @@
 import type { ElementType } from 'react'
-import { SiPython, SiDjango, SiAngular, SiReact, SiTypescript, SiJavascript, SiFlutter, SiDart, SiPostgresql, SiMysql, SiRedis, SiElasticsearch, SiSqlite, SiWebrtc, SiCelery, SiNginx, SiGunicorn, SiLinux, SiGit, SiPostman, SiSwagger, SiFigma, SiJira, SiTwilio, SiRazorpay, SiPaytm, SiPhonepe, SiJsonwebtokens } from 'react-icons/si'
+import { SiPython, SiDjango, SiAngular, SiReact, SiTypescript, SiJavascript, SiPostgresql, SiMysql, SiRedis, SiElasticsearch, SiSqlite, SiWebrtc, SiCelery, SiNginx, SiGunicorn, SiLinux, SiGit, SiPostman, SiSwagger, SiFigma, SiJira, SiTwilio, SiRazorpay, SiPaytm, SiPhonepe, SiJsonwebtokens } from 'react-icons/si'
 import { FaAws } from 'react-icons/fa'
 import { Radio, Cable, ShieldCheck, KeyRound, CreditCard, Sparkles, Server } from 'lucide-react'
 
@@ -17,7 +17,7 @@ export type Skill = { name: string; icon: ElementType }
 export const SKILLS: Record<string, Skill[]> = {
   Backend: [{ name: 'Python', icon: SiPython }, { name: 'Django', icon: SiDjango }, { name: 'Django REST Framework', icon: Server }, { name: 'Celery', icon: SiCelery }],
   Frontend: [{ name: 'Angular', icon: SiAngular }, { name: 'React', icon: SiReact }, { name: 'TypeScript', icon: SiTypescript }, { name: 'JavaScript', icon: SiJavascript }],
-  Mobile: [{ name: 'Flutter', icon: SiFlutter }, { name: 'Dart', icon: SiDart }],
+  // Mobile: [{ name: 'Flutter', icon: SiFlutter }, { name: 'Dart', icon: SiDart }],
   Databases: [{ name: 'PostgreSQL', icon: SiPostgresql }, { name: 'MySQL', icon: SiMysql }, { name: 'Redis', icon: SiRedis }, { name: 'Elasticsearch', icon: SiElasticsearch }, { name: 'SQLite', icon: SiSqlite }],
   'Real-Time': [{ name: 'WebSockets', icon: Cable }, { name: 'WebRTC', icon: SiWebrtc }, { name: 'RTMP', icon: Radio }],
   Security: [{ name: 'JWT', icon: SiJsonwebtokens }, { name: 'OAuth', icon: KeyRound }, { name: 'RBAC', icon: ShieldCheck }],
@@ -39,5 +39,5 @@ export const PROJECTS: Project[] = [
   { name: 'Publication Web Platform', url: 'https://mastermindpublication.com', category: 'Business', description: 'A publication website with online payments through the Cashfree gateway.', stack: ['Python', 'Django', 'jQuery', 'Cashfree'] },
   { name: 'TimeStint', url: 'https://timestint.com', category: 'Real-Time', description: 'An Angular web application with live updates over WebSockets.', stack: ['Angular', 'TypeScript', 'RxJS', 'REST APIs', 'WebSockets'] },
 ]
-export const EXPERIENCE_POINTS = ['Multi-tenant backend systems', 'Secure authentication and authorization', 'Redis and Celery for caching and background tasks', 'REST API development', 'Real-time messaging', 'WebRTC audio/video', 'Angular, React and Flutter development', 'Payment gateway integrations', 'AWS and deployment']
+export const EXPERIENCE_POINTS = ['Multi-tenant backend systems', 'Secure authentication and authorization', 'Redis and Celery for caching and background tasks', 'REST API development', 'Real-time messaging', 'WebRTC audio/video', 'Angular and React', 'Payment gateway integrations', 'AWS and deployment']
 export const PROFILE_IMAGE = 'manoj-p-1.png' // e.g. '/profile.png' (put the file in /public). Empty shows an illustration.

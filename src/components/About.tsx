@@ -16,7 +16,7 @@ export default function About() {
           <SectionHead id="about" label="About me" title="Need a Reliable Engineer? I Can Help You!" />
           <Reveal className="space-y-4 text-sm leading-relaxed text-mut">
             <p>I’m Manoj Soni, a Full Stack Software Engineer with 4+ years of experience building enterprise SaaS platforms, backend architecture and real-time applications.</p>
-            <p>My work spans enterprise and government projects, from multi-tenant backends and secure authentication to live messaging, audio/video and payment integrations. I work across Django, Angular, React and Flutter, and take features end to end, from requirements to deployment on AWS.</p>
+            <p>My work spans enterprise and government projects, from multi-tenant backends and secure authentication to live messaging, audio/video and payment integrations. I work across Django, Angular, React, and take features end to end, from requirements to deployment on AWS.</p>
             <div className="flex flex-wrap gap-3 pt-3">
               <a href="#contact" className="bg-brand px-6 py-3 text-xs font-bold uppercase tracking-wider text-onbrand transition hover:opacity-90">Hire me</a>
               <a href={RESUME_PATH} download className="border border-ink px-6 py-3 text-xs font-bold uppercase tracking-wider text-ink transition hover:bg-ink hover:text-bg">Download CV</a>
